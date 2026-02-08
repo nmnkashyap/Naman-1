@@ -126,6 +126,29 @@
       from { transform: scale(.96); opacity: 0; }
       to { transform: scale(1); opacity: 1; }
     }
+    .propose-text {
+  font-size: clamp(34px, 5vw, 52px);
+  color: #ff2f75;
+  text-shadow: 0 6px 18px rgba(255, 47, 117, 0.35);
+  animation: lovePop 0.6s ease forwards;
+}
+
+.propose-sub {
+  font-size: 18px;
+  margin-top: 8px;
+  opacity: 0.85;
+}
+
+@keyframes lovePop {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
   </style>
 </head>
 
@@ -171,7 +194,7 @@
             fill="#ff7aa2"/>
     </svg>
 
-    <h1>Aakanksha will you be my valentine?</h1>
+    <h1>Aakanksha will you be my Valentine?</h1>
 
     <section class="button-zone" id="zone">
       <button id="yesBtn">Yes</button>
@@ -182,11 +205,13 @@
     <div class="hint" id="hint">“No” seems a bit shy 😈</div>
 
     <section class="result" id="result">
-      <h2>YAY! 🎉</h2>
+    <h2 class="propose-text">Happy Propose Day 💖✨</h2>
+  <p class="propose-sub">I’m so lucky to have you 🥰</p>
+  </p>
       <img
         class="fireworks"
-        src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif"
-        alt="Fireworks"
+        src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXI2eXNhMHdsNzE4bGp4MzV5a2ZlcnNoYTdyZnNrNDZtZHI3NTE5aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qFmdpUKAFZ6rMobzzu/giphy.gif"
+        alt="A warm hug"
       />
     </section>
   </main>
@@ -300,6 +325,7 @@
   </script>
 </body>
 </html>
+
 
 
 
